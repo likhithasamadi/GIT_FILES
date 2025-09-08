@@ -1,0 +1,10 @@
+create table equipment(
+			equipmentNo char(5) primary key,
+			type varchar(50),
+			company varchar(50),
+			Modal varchar(50),
+			cost number(5),
+			warenty number(3,1)
+);
+
+			

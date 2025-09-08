@@ -1,0 +1,36 @@
+create table SCHOOL(
+	RegdNo char(8)	Primary Key,
+	SchoolName VARCHAR(50)	Not Null,
+	Status CHAR(10) check (status in('RUNNING', 'CLOSED')),
+	Hno VARCHAR(50)	Not Null,
+	Street VARCHAR(50) Not Null,
+	Area VARCHAR(50) Not Null,
+	City VARCHAR(50) Not Null,
+	Pincode VARCHAR(6) Not Null,
+	PhoneNo VARCHAR(13) Not Null,
+	Email VARCHAR(100) Not Null,
+	Logo BLOB null
+);
+
+
+RegdNo, SchoolName, Status, Hno, Street, Area, City, Pincode, PhoneNo, Email, Logo
+
+
+update School set SchoolName = ?, Status = ?, Hno = ?, Street = ? , Area = ? , City = ?, Pincode = ?, PhoneNo = ? , Email = ? , Logo = ? where regdno = ?
+	
+delete from school where regdno = ?
+
+
+select RegdNo, SchoolName, Status, Hno, Street, Area, City, Pincode, PhoneNo, Email, Logo from school where regdno=?
+
+Starts with "REGD" followed by 4 digit serial number
+There should be atleast one letter
+Only one of the two values (RUNNING / CLOSED)	
+There should be atleast one digit	
+There should be atleast one letter
+There should be atleast one letter
+There should be atleast one letter
+6 digit characters only
+13 digit characters only
+100 digit characters only. Should only one @. Should have only embedded periods.
+
